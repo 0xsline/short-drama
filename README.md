@@ -39,6 +39,10 @@
 
 ## 安装方式
 
+### 在线运行（免安装）
+
+无需本地克隆仓库或配置 AI 编程助手，直接在浏览器中[在线运行微短剧剧本创作流程](https://socialistic.ai/zh/skill/short-drama-9188a0?utm_source=github&utm_medium=readme&utm_campaign=20261213-film-tv-writer-skills&utm_content=hyperlink)（进入后输入 `/start` 或直接描述题材即可开始）。
+
 ### 全局安装（推荐）
 
 将本仓库克隆到 AI 编程助手的技能目录：
